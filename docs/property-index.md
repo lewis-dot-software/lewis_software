@@ -45,6 +45,10 @@ Test: [test/message.test.mjs](../test/message.test.mjs)
 
 ### HOS-2: A field within its limit
 
-Each of a post's name, email and message is read for sending exactly while it is within its limit, the others within theirs.
+Each of these is read for sending exactly while it is within its limit, the others within theirs:
+
+- A post's name.
+- Its email.
+- And its message.
 
 Test: [test/message.test.mjs](../test/message.test.mjs)

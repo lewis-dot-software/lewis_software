@@ -60,7 +60,7 @@ const anyField = fc.constantFrom(...Object.keys(filled)).chain((field) =>
     .map((length) => ({ field, length })),
 );
 
-test("HOS-2: Each of a post's name, email and message is read for sending exactly while it is within its limit, the others within theirs.", async () => {
+test("HOS-2: Each of these is read for sending exactly while it is within its limit, the others within theirs: a post's name, its email, and its message.", async () => {
   await fc.assert(
     fc.asyncProperty(anyField, async ({ field, length }) => {
       const reading = await readMessage(post({ ...sam, [field]: filled[field](length) }));
