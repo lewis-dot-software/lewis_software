@@ -21,7 +21,7 @@ final class SiteHeader extends StatelessComponent {
       const Logo(),
       // Its own element, so the name stays one run of text however the
       // build lays out the link's markup.
-      span([
+      const span([
         .text('lewis'),
         span(classes: 'accent', [.text('.')]),
         .text('software'),
@@ -31,12 +31,12 @@ final class SiteHeader extends StatelessComponent {
       attributes: {'aria-label': 'Sections'},
       [
         a(href: '${Page.home.path.value}#${HomePage.toolsId}', [
-          .text('Tools'),
+          const .text('Tools'),
         ]),
         a(
           href: Page.contact.path.value,
           attributes: {if (current == .contact) 'aria-current': 'page'},
-          [.text('Contact')],
+          [const .text('Contact')],
         ),
         const ThemeToggle(),
       ],

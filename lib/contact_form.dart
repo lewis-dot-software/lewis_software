@@ -40,19 +40,21 @@ final class ContactForm extends StatelessComponent {
         classes: 'alert',
         attributes: {'role': 'alert', 'hidden': ''},
         [
-          p(classes: 'alert-title', [.text('Your message did not send.')]),
+          const p(classes: 'alert-title', [
+            .text('Your message did not send.'),
+          ]),
           p([
-            .text(
+            const .text(
               'Everything you wrote is still here. Try again in a moment, or '
               'write to ',
             ),
-            a(href: Elsewhere.email.href, [.text(emailAddress)]),
-            .text('.'),
+            a(href: Elsewhere.email.href, [const .text(emailAddress)]),
+            const .text('.'),
           ]),
         ],
       ),
       fieldset(classes: 'topics', [
-        legend([
+        const legend([
           .text('${Topic.legend} '),
           span(classes: 'tag tag-optional', [.text('Optional')]),
         ]),
@@ -60,15 +62,15 @@ final class ContactForm extends StatelessComponent {
           for (final Topic topic in Topic.values) TopicChip(topic),
         ]),
       ]),
-      div(classes: 'pair', [
-        const FieldControl(.name, describedBy: hintId),
-        const FieldControl(.email, describedBy: hintId),
+      const div(classes: 'pair', [
+        FieldControl(.name, describedBy: hintId),
+        FieldControl(.email, describedBy: hintId),
       ]),
-      p(id: hintId, classes: 'hint', [
+      const p(id: hintId, classes: 'hint', [
         .text('Your name and email are for the reply, nothing else.'),
       ]),
       const FieldControl(.message),
-      div(classes: 'send', [
+      const div(classes: 'send', [
         button(id: sendId, type: .submit, [.text('Send message')]),
         p(classes: 'hint', [
           .text('Sent by email, with nothing kept on this site.'),

@@ -28,12 +28,12 @@ final class ThemeToggle extends StatelessComponent {
         classes: 'theme-icon icon-light',
         attributes: {'aria-hidden': 'true', 'focusable': 'false'},
         [
-          circle(cx: '12', cy: '12', r: '4', []),
+          const circle(cx: '12', cy: '12', r: '4', []),
           for (final _Ray ray in _rays)
             line(x1: ray.x1, y1: ray.y1, x2: ray.x2, y2: ray.y2, []),
         ],
       ),
-      svg(
+      const svg(
         viewBox: '0 0 24 24',
         classes: 'theme-icon icon-dark',
         attributes: {'aria-hidden': 'true', 'focusable': 'false'},

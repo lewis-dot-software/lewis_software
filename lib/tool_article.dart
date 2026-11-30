@@ -22,9 +22,9 @@ final class ToolArticle extends StatelessComponent {
           .text(tool.tail),
         ]),
         p(classes: 'links', [
-          a(href: tool.source, [.text('Source')]),
+          a(href: tool.source, [const .text('Source')]),
           if (tool.package case final String package)
-            a(href: package, [.text('pub.dev')]),
+            a(href: package, [const .text('pub.dev')]),
         ]),
       ]);
 }

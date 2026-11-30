@@ -19,7 +19,7 @@ final class HomePage extends StatelessComponent {
   @override
   Component build(BuildContext context) => .fragment([
     main_([
-      section(classes: 'hero', [
+      const section(classes: 'hero', [
         h1([
           .text('Software that respects you'),
           span(classes: 'accent', [.text('.')]),
@@ -37,7 +37,7 @@ final class HomePage extends StatelessComponent {
         ]),
       ]),
       section(id: toolsId, classes: 'tools', [
-        h2([.text('Tools')]),
+        const h2([.text('Tools')]),
         div(classes: 'tool-grid', [
           for (final Tool tool in Tool.values) ToolArticle(tool),
         ]),

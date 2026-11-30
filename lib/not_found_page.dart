@@ -13,21 +13,21 @@ final class NotFoundPage extends StatelessComponent {
   @override
   Component build(BuildContext context) => .fragment([
     main_(classes: 'not-found', [
-      p(classes: 'status', [const Mark(.never), .text('404')]),
-      h1([
+      const p(classes: 'status', [Mark(.never), .text('404')]),
+      const h1([
         .text('Nothing lives here'),
         span(classes: 'accent', [.text('.')]),
       ]),
-      p(classes: 'lead', [
+      const p(classes: 'lead', [
         .text(
           "The page you were after isn't on lewis.software. It may have "
           'moved, or the link may have a typo.',
         ),
       ]),
       p(classes: 'back', [
-        a(href: Page.home.path.value, [.text('Back to the home page')]),
+        a(href: Page.home.path.value, [const .text('Back to the home page')]),
       ]),
     ]),
-    footer(classes: 'site-footer', [const Stamp()]),
+    const footer(classes: 'site-footer', [Stamp()]),
   ]);
 }

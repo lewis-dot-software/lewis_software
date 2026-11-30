@@ -10,5 +10,5 @@ final class Stamp extends StatelessComponent {
 
   @override
   Component build(BuildContext context) =>
-      div(classes: 'stamp', [const Logo()]);
+      const div(classes: 'stamp', [Logo()]);
 }

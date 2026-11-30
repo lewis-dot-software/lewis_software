@@ -14,22 +14,22 @@ final class SiteFooter extends StatelessComponent {
   @override
   Component build(BuildContext context) => footer(classes: 'site-footer', [
     div(classes: 'footer-lead', [
-      p([
+      const p([
         .text(
           'lewis.software is run by Dan Lewis, who builds, tests and signs '
           'every release.',
         ),
       ]),
       p(classes: 'links', [
-        a(href: Elsewhere.githubOrg.href, [.text('GitHub')]),
+        a(href: Elsewhere.githubOrg.href, [const .text('GitHub')]),
         if (Tool.anyOnPub)
-          a(href: Elsewhere.pubPublisher.href, [.text('pub.dev')]),
+          a(href: Elsewhere.pubPublisher.href, [const .text('pub.dev')]),
       ]),
     ]),
     p(classes: 'footer-note', [
-      .text('No cookies, no tracking, nothing loaded from anyone else. '),
-      a(href: Elsewhere.siteSource.href, [.text("This site's source")]),
-      .text('.'),
+      const .text('No cookies, no tracking, nothing loaded from anyone else. '),
+      a(href: Elsewhere.siteSource.href, [const .text("This site's source")]),
+      const .text('.'),
     ]),
     const Stamp(),
   ]);

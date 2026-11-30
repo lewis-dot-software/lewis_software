@@ -32,12 +32,12 @@ final class Site extends AsyncStatelessComponent {
       meta: {'color-scheme': 'light dark'},
       head: [
         // Declared, so a browser fetches it in place of `/favicon.ico`.
-        link(rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml'),
-        link(rel: 'stylesheet', href: '/site.css'),
+        const link(rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml'),
+        const link(rel: 'stylesheet', href: '/site.css'),
         // Loaded before the body, so a theme the reader chose applies before
         // the first paint.
-        script(src: '/theme.js'),
-        if (page == .contact) script(src: '/contact.js', defer: true),
+        const script(src: '/theme.js'),
+        if (page == .contact) const script(src: '/contact.js', defer: true),
       ],
       body: .fragment([
         SiteHeader(page),

@@ -17,11 +17,11 @@ final class ContactPage extends StatelessComponent {
   Component build(BuildContext context) => .fragment([
     main_(classes: 'contact', [
       div(classes: 'contact-words', [
-        h1([
+        const h1([
           .text('Get in touch'),
           span(classes: 'accent', [.text('.')]),
         ]),
-        p(classes: 'lead', [
+        const p(classes: 'lead', [
           .text(
             'A question about a tool, a bug you have found, or an app you '
             'would like built. Every message is read and answered by an '
@@ -50,14 +50,14 @@ final class ContactPage extends StatelessComponent {
           ContactRow(
             heading: 'Prefer your own mail?',
             body: [
-              .text('Write to '),
-              a(href: Elsewhere.email.href, [.text(emailAddress)]),
-              .text('.'),
+              const .text('Write to '),
+              a(href: Elsewhere.email.href, [const .text(emailAddress)]),
+              const .text('.'),
             ],
           ),
         ]),
       ]),
-      div(classes: 'contact-reply', [const ContactForm(), const SentPanel()]),
+      const div(classes: 'contact-reply', [ContactForm(), SentPanel()]),
     ]),
     const SiteFooter(),
   ]);

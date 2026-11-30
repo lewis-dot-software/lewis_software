@@ -23,18 +23,18 @@ final class SentPanel extends StatelessComponent {
     classes: 'panel sent',
     attributes: {'hidden': '', 'tabindex': '-1', 'aria-labelledby': headingId},
     [
-      h2(id: headingId, [
+      const h2(id: headingId, [
         .text('Message sent'),
         span(classes: 'accent', [.text('.')]),
       ]),
-      p([
+      const p([
         .text(
           "Thanks for your message. I'll get back to you as soon as possible.",
         ),
       ]),
       p(classes: 'links', [
-        a(href: Page.contact.path.value, [.text('Send another message')]),
-        a(href: Page.home.path.value, [.text('Back to the home page')]),
+        a(href: Page.contact.path.value, [const .text('Send another message')]),
+        a(href: Page.home.path.value, [const .text('Back to the home page')]),
       ]),
     ],
   );
