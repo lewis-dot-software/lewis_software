@@ -21,16 +21,16 @@ final class ThemeToggle extends StatelessComponent {
   Component build(BuildContext context) => button(
     id: id,
     type: .button,
-    attributes: {'hidden': '', 'aria-label': 'Switch theme'},
+    attributes: const {'hidden': '', 'aria-label': 'Switch theme'},
     [
       svg(
         viewBox: '0 0 24 24',
         classes: 'theme-icon icon-light',
-        attributes: {'aria-hidden': 'true', 'focusable': 'false'},
+        attributes: const {'aria-hidden': 'true', 'focusable': 'false'},
         [
           const circle(cx: '12', cy: '12', r: '4', []),
           for (final _Ray ray in _rays)
-            line(x1: ray.x1, y1: ray.y1, x2: ray.x2, y2: ray.y2, []),
+            line(x1: ray.x1, y1: ray.y1, x2: ray.x2, y2: ray.y2, const []),
         ],
       ),
       const svg(

@@ -42,7 +42,7 @@ final class FieldControl extends StatelessComponent {
           name: field.name,
           rows: 8,
           attributes: attributes,
-          [],
+          const [],
         ),
       },
     ]);

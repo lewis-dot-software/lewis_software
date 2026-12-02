@@ -38,7 +38,7 @@ final class ContactForm extends StatelessComponent {
       div(
         id: failedId,
         classes: 'alert',
-        attributes: {'role': 'alert', 'hidden': ''},
+        attributes: const {'role': 'alert', 'hidden': ''},
         [
           const p(classes: 'alert-title', [
             .text('Your message did not send.'),
@@ -48,7 +48,7 @@ final class ContactForm extends StatelessComponent {
               'Everything you wrote is still here. Try again in a moment, or '
               'write to ',
             ),
-            a(href: Elsewhere.email.href, [const .text(emailAddress)]),
+            a(href: Elsewhere.email.href, const [.text(emailAddress)]),
             const .text('.'),
           ]),
         ],

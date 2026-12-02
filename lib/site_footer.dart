@@ -21,14 +21,14 @@ final class SiteFooter extends StatelessComponent {
         ),
       ]),
       p(classes: 'links', [
-        a(href: Elsewhere.githubOrg.href, [const .text('GitHub')]),
+        a(href: Elsewhere.githubOrg.href, const [.text('GitHub')]),
         if (Tool.anyOnPub)
-          a(href: Elsewhere.pubPublisher.href, [const .text('pub.dev')]),
+          a(href: Elsewhere.pubPublisher.href, const [.text('pub.dev')]),
       ]),
     ]),
     p(classes: 'footer-note', [
       const .text('No cookies, no tracking, nothing loaded from anyone else. '),
-      a(href: Elsewhere.siteSource.href, [const .text("This site's source")]),
+      a(href: Elsewhere.siteSource.href, const [.text("This site's source")]),
       const .text('.'),
     ]),
     const Stamp(),

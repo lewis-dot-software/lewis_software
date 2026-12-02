@@ -51,7 +51,7 @@ final class ContactPage extends StatelessComponent {
             heading: 'Prefer your own mail?',
             body: [
               const .text('Write to '),
-              a(href: Elsewhere.email.href, [const .text(emailAddress)]),
+              a(href: Elsewhere.email.href, const [.text(emailAddress)]),
               const .text('.'),
             ],
           ),

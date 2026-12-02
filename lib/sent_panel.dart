@@ -21,7 +21,11 @@ final class SentPanel extends StatelessComponent {
   Component build(BuildContext context) => section(
     id: id,
     classes: 'panel sent',
-    attributes: {'hidden': '', 'tabindex': '-1', 'aria-labelledby': headingId},
+    attributes: const {
+      'hidden': '',
+      'tabindex': '-1',
+      'aria-labelledby': headingId,
+    },
     [
       const h2(id: headingId, [
         .text('Message sent'),
@@ -33,8 +37,8 @@ final class SentPanel extends StatelessComponent {
         ),
       ]),
       p(classes: 'links', [
-        a(href: Page.contact.path.value, [const .text('Send another message')]),
-        a(href: Page.home.path.value, [const .text('Back to the home page')]),
+        a(href: Page.contact.path.value, const [.text('Send another message')]),
+        a(href: Page.home.path.value, const [.text('Back to the home page')]),
       ]),
     ],
   );

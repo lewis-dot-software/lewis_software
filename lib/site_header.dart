@@ -17,26 +17,26 @@ final class SiteHeader extends StatelessComponent {
 
   @override
   Component build(BuildContext context) => header(classes: 'site-header', [
-    a(href: Page.home.path.value, classes: 'wordmark', [
-      const Logo(),
+    a(href: Page.home.path.value, classes: 'wordmark', const [
+      Logo(),
       // Its own element, so the name stays one run of text however the
       // build lays out the link's markup.
-      const span([
+      span([
         .text('lewis'),
         span(classes: 'accent', [.text('.')]),
         .text('software'),
       ]),
     ]),
     nav(
-      attributes: {'aria-label': 'Sections'},
+      attributes: const {'aria-label': 'Sections'},
       [
-        a(href: '${Page.home.path.value}#${HomePage.toolsId}', [
-          const .text('Tools'),
+        a(href: '${Page.home.path.value}#${HomePage.toolsId}', const [
+          .text('Tools'),
         ]),
         a(
           href: Page.contact.path.value,
           attributes: {if (current == .contact) 'aria-current': 'page'},
-          [const .text('Contact')],
+          const [.text('Contact')],
         ),
         const ThemeToggle(),
       ],

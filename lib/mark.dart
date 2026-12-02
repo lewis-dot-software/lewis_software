@@ -14,7 +14,7 @@ final class Mark extends StatelessComponent {
   @override
   Component build(BuildContext context) => span(
     classes: 'mark mark-${promise.name}',
-    attributes: {'aria-hidden': 'true'},
+    attributes: const {'aria-hidden': 'true'},
     [.text(promise.mark)],
   );
 }

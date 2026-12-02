@@ -25,7 +25,7 @@ final class NotFoundPage extends StatelessComponent {
         ),
       ]),
       p(classes: 'back', [
-        a(href: Page.home.path.value, [const .text('Back to the home page')]),
+        a(href: Page.home.path.value, const [.text('Back to the home page')]),
       ]),
     ]),
     const footer(classes: 'site-footer', [Stamp()]),

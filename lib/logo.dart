@@ -16,10 +16,10 @@ final class Logo extends StatelessComponent {
   Component build(BuildContext context) => svg(
     viewBox: viewBox,
     classes: 'logo',
-    attributes: {'aria-hidden': 'true', 'focusable': 'false'},
+    attributes: const {'aria-hidden': 'true', 'focusable': 'false'},
     [
       for (final LogoStroke stroke in LogoStroke.values)
-        path(d: stroke.path, classes: 'logo-${stroke.name}', []),
+        path(d: stroke.path, classes: 'logo-${stroke.name}', const []),
     ],
   );
 }
